@@ -1,5 +1,5 @@
 # NetPulse Fiber — Full-Stack Wi-Fi Hotspot Billing & ISP NOC System
-*Live Demo:* http://infinityfreeapp.com | *Admin NOC:* http://infinityfreeapp.com/admin.php (admin / admin123)
+*Live Demo:*  netpulse-wifi.infinityfreeapp.com | *Admin NOC:* netpulse-wifi.infinityfreeapp.com/admin.php (admin / admin123)
 A commercial-grade ISP Captive Portal and Network Operations Center (NOC) billing system engineered with **PHP 8 (PDO)**, **MySQL**, **JavaScript (Fetch API)**, and **Modern CSS**.
 
 ![Captive Portal Preview](screenshots/portal.png)
